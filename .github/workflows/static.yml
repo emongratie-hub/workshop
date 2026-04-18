@@ -1,0 +1,965 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+  <meta charset='UTF-8'/>
+  <meta name='viewport' content='width=device-width, initial-scale=1.0'/>
+  <title>Workplace Wellness Workshop - 193 Micro-Practices | Micro-Practice Method</title>
+  <meta name='description' content='Transform workplace stress into peak performance with 193 evidence-based micro-practices. Corporate wellness workshops for busy professionals.'/>
+  
+  <style>
+    /* ═══════════════════════════════════════════════════════════════
+       BLOGGER-SAFE CSS - NO EXTERNAL DEPENDENCIES
+       Uses web-safe fonts and inline everything
+    ═══════════════════════════════════════════════════════════════ */
+    
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    :root {
+      --primary: #028090;
+      --secondary: #00A896;
+      --accent: #02C39A;
+      --dark: #264653;
+      --light: #F8F9FA;
+      --white: #FFFFFF;
+      --text: #264653;
+      --text-light: #6C757D;
+      --highlight: #E9F7F5;
+    }
+    
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: var(--text);
+      line-height: 1.6;
+      background: var(--white);
+    }
+    
+    h1, h2, h3, h4, h5, h6 {
+      font-family: Georgia, 'Times New Roman', serif;
+      font-weight: 700;
+      line-height: 1.2;
+      margin-bottom: 1rem;
+    }
+    
+    h1 { font-size: 2.5rem; }
+    h2 { font-size: 2rem; }
+    h3 { font-size: 1.5rem; }
+    
+    p { margin-bottom: 1rem; }
+    
+    img { max-width: 100%; height: auto; }
+    
+    a {
+      color: var(--primary);
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+    
+    a:hover { color: var(--secondary); }
+    
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    
+    .section {
+      padding: 60px 0;
+    }
+    
+    .section-title {
+      text-align: center;
+      margin-bottom: 3rem;
+      color: var(--dark);
+    }
+    
+    .section-subtitle {
+      text-align: center;
+      color: var(--text-light);
+      font-size: 1.1rem;
+      margin-top: -1.5rem;
+      margin-bottom: 3rem;
+    }
+    
+    /* ═══════════════════════════════════════════════════════════════
+       HEADER / NAVIGATION
+    ═══════════════════════════════════════════════════════════════ */
+    
+    .header {
+      background: var(--white);
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      padding: 1rem 0;
+    }
+    
+    .nav-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    
+    .logo {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--primary);
+      font-family: Georgia, serif;
+    }
+    
+    .nav-menu {
+      display: flex;
+      list-style: none;
+      gap: 2rem;
+      flex-wrap: wrap;
+    }
+    
+    .nav-menu a {
+      color: var(--text);
+      font-weight: 500;
+      padding: 0.5rem 0;
+    }
+    
+    .nav-menu a:hover {
+      color: var(--primary);
+    }
+    
+    /* ═══════════════════════════════════════════════════════════════
+       HERO SECTION
+    ═══════════════════════════════════════════════════════════════ */
+    
+    .hero {
+      background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+      color: var(--white);
+      padding: 80px 0;
+      text-align: center;
+    }
+    
+    .hero h1 {
+      font-size: 3rem;
+      margin-bottom: 1.5rem;
+      color: var(--white);
+    }
+    
+    .hero-subtitle {
+      font-size: 1.5rem;
+      margin-bottom: 1rem;
+      opacity: 0.95;
+    }
+    
+    .hero-description {
+      font-size: 1.1rem;
+      margin-bottom: 2.5rem;
+      opacity: 0.9;
+      max-width: 800px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    
+    .hero-cta {
+      display: inline-flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    
+    .btn {
+      padding: 1rem 2rem;
+      border-radius: 50px;
+      font-weight: 600;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: all 0.3s;
+      border: 2px solid transparent;
+      display: inline-block;
+      text-align: center;
+    }
+    
+    .btn-primary {
+      background: var(--white);
+      color: var(--primary);
+    }
+    
+    .btn-primary:hover {
+      background: var(--light);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    }
+    
+    .btn-outline {
+      background: transparent;
+      color: var(--white);
+      border-color: var(--white);
+    }
+    
+    .btn-outline:hover {
+      background: var(--white);
+      color: var(--primary);
+    }
+    
+    /* ═══════════════════════════════════════════════════════════════
+       STATS SECTION
+    ═══════════════════════════════════════════════════════════════ */
+    
+    .stats {
+      background: var(--light);
+      padding: 40px 0;
+    }
+    
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 2rem;
+      text-align: center;
+    }
+    
+    .stat-item {
+      padding: 1.5rem;
+    }
+    
+    .stat-number {
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: var(--primary);
+      font-family: Georgia, serif;
+    }
+    
+    .stat-label {
+      color: var(--text-light);
+      margin-top: 0.5rem;
+    }
+    
+    /* ═══════════════════════════════════════════════════════════════
+       ABOUT SECTION
+    ═══════════════════════════════════════════════════════════════ */
+    
+    .about {
+      background: var(--white);
+    }
+    
+    .about-content {
+      max-width: 900px;
+      margin: 0 auto;
+      text-align: center;
+    }
+    
+    .about-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+      margin-top: 3rem;
+    }
+    
+    .about-card {
+      background: var(--highlight);
+      padding: 2rem;
+      border-radius: 10px;
+      text-align: center;
+      border: 2px solid var(--secondary);
+    }
+    
+    .about-icon {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+    }
+    
+    .about-card h3 {
+      color: var(--dark);
+      margin-bottom: 0.5rem;
+    }
+    
+    /* ═══════════════════════════════════════════════════════════════
+       CATEGORIES SECTION
+    ═══════════════════════════════════════════════════════════════ */
+    
+    .categories {
+      background: var(--light);
+    }
+    
+    .category-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+    }
+    
+    .category-card {
+      background: var(--white);
+      padding: 2rem;
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+      border-left: 4px solid var(--primary);
+    }
+    
+    .category-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+    }
+    
+    .category-header {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 1rem;
+    }
+    
+    .category-icon {
+      font-size: 2.5rem;
+    }
+    
+    .category-card h3 {
+      color: var(--dark);
+      font-size: 1.3rem;
+      margin-bottom: 0.5rem;
+    }
+    
+    .category-description {
+      color: var(--text-light);
+      font-size: 0.95rem;
+    }
+    
+    /* ═══════════════════════════════════════════════════════════════
+       BENEFITS SECTION
+    ═══════════════════════════════════════════════════════════════ */
+    
+    .benefits {
+      background: var(--white);
+    }
+    
+    .benefits-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2rem;
+    }
+    
+    .benefit-card {
+      background: var(--light);
+      padding: 2rem;
+      border-radius: 10px;
+      display: flex;
+      gap: 1.5rem;
+    }
+    
+    .benefit-icon {
+      font-size: 3rem;
+      flex-shrink: 0;
+    }
+    
+    .benefit-content h3 {
+      color: var(--dark);
+      margin-bottom: 0.5rem;
+      font-size: 1.2rem;
+    }
+    
+    .benefit-content p {
+      color: var(--text-light);
+      margin-bottom: 0;
+    }
+    
+    /* ═══════════════════════════════════════════════════════════════
+       FORMATS SECTION
+    ═══════════════════════════════════════════════════════════════ */
+    
+    .formats {
+      background: var(--light);
+    }
+    
+    .format-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+    }
+    
+    .format-card {
+      background: var(--white);
+      padding: 2rem;
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      border-top: 4px solid var(--accent);
+    }
+    
+    .format-duration {
+      display: inline-block;
+      background: var(--primary);
+      color: var(--white);
+      padding: 0.5rem 1rem;
+      border-radius: 20px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+    }
+    
+    .format-card h3 {
+      color: var(--dark);
+      margin-bottom: 1rem;
+    }
+    
+    .format-description {
+      color: var(--text);
+      margin-bottom: 1rem;
+    }
+    
+    .format-ideal {
+      color: var(--text-light);
+      font-size: 0.9rem;
+      font-style: italic;
+      margin-bottom: 0;
+    }
+    
+    /* ═══════════════════════════════════════════════════════════════
+       TESTIMONIALS SECTION
+    ═══════════════════════════════════════════════════════════════ */
+    
+    .testimonials {
+      background: var(--white);
+    }
+    
+    .testimonial-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2rem;
+    }
+    
+    .testimonial-card {
+      background: var(--light);
+      padding: 2rem;
+      border-radius: 10px;
+      position: relative;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    }
+    
+    .quote-mark {
+      font-size: 4rem;
+      color: var(--secondary);
+      position: absolute;
+      top: 0;
+      left: 1rem;
+      opacity: 0.3;
+      line-height: 1;
+    }
+    
+    .testimonial-text {
+      font-style: italic;
+      color: var(--text);
+      margin-bottom: 1.5rem;
+      position: relative;
+      z-index: 1;
+    }
+    
+    .testimonial-author {
+      font-weight: 600;
+      color: var(--dark);
+    }
+    
+    .testimonial-company {
+      color: var(--text-light);
+      font-size: 0.9rem;
+    }
+    
+    /* ═══════════════════════════════════════════════════════════════
+       CONTACT SECTION
+    ═══════════════════════════════════════════════════════════════ */
+    
+    .contact {
+      background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+      color: var(--white);
+      text-align: center;
+    }
+    
+    .contact h2 {
+      color: var(--white);
+    }
+    
+    .contact-content {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    
+    .contact-methods {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 2rem;
+      margin-top: 3rem;
+    }
+    
+    .contact-method {
+      background: rgba(255,255,255,0.15);
+      padding: 2rem;
+      border-radius: 10px;
+      backdrop-filter: blur(10px);
+    }
+    
+    .contact-method-icon {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
+    
+    .contact-method h3 {
+      color: var(--white);
+      font-size: 1.1rem;
+      margin-bottom: 0.5rem;
+    }
+    
+    .contact-method a {
+      color: var(--white);
+      font-weight: 600;
+      word-break: break-word;
+    }
+    
+    .contact-method a:hover {
+      opacity: 0.8;
+    }
+    
+    /* ═══════════════════════════════════════════════════════════════
+       FOOTER
+    ═══════════════════════════════════════════════════════════════ */
+    
+    .footer {
+      background: var(--dark);
+      color: var(--white);
+      padding: 2rem 0;
+      text-align: center;
+    }
+    
+    .footer p {
+      margin-bottom: 0;
+      opacity: 0.8;
+    }
+    
+    /* ═══════════════════════════════════════════════════════════════
+       RESPONSIVE DESIGN
+    ═══════════════════════════════════════════════════════════════ */
+    
+    @media (max-width: 768px) {
+      h1 { font-size: 2rem; }
+      h2 { font-size: 1.75rem; }
+      
+      .hero h1 { font-size: 2.2rem; }
+      .hero-subtitle { font-size: 1.2rem; }
+      
+      .nav-menu {
+        gap: 1rem;
+      }
+      
+      .section {
+        padding: 40px 0;
+      }
+      
+      .stat-number {
+        font-size: 2rem;
+      }
+      
+      .hero-cta {
+        flex-direction: column;
+        align-items: center;
+      }
+      
+      .btn {
+        width: 100%;
+        max-width: 300px;
+      }
+    }
+    
+    /* ═══════════════════════════════════════════════════════════════
+       SMOOTH SCROLLING
+    ═══════════════════════════════════════════════════════════════ */
+    
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════════════════════════
+       HEADER / NAVIGATION
+  ═══════════════════════════════════════════════════════════════ -->
+  <header class='header'>
+    <div class='container'>
+      <nav class='nav-container'>
+        <div class='logo'>Micro-Practice Method</div>
+        <ul class='nav-menu'>
+          <li><a href='#about'>About</a></li>
+          <li><a href='#categories'>Categories</a></li>
+          <li><a href='#benefits'>Benefits</a></li>
+          <li><a href='#formats'>Formats</a></li>
+          <li><a href='#contact'>Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ═══════════════════════════════════════════════════════════════
+       HERO SECTION
+  ═══════════════════════════════════════════════════════════════ -->
+  <section class='hero'>
+    <div class='container'>
+      <h1>Transform Workplace Stress Into Peak Performance</h1>
+      <p class='hero-subtitle'>193 Evidence-Based Micro-Practices</p>
+      <p class='hero-description'>Quick, practical wellness techniques (1-5 minutes each) that busy professionals can use immediately—at their desk, in meetings, or anywhere. No equipment required.</p>
+      <div class='hero-cta'>
+        <a href='#contact' class='btn btn-primary'>Schedule Free Consultation</a>
+        <a href='#about' class='btn btn-outline'>Learn More</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════════
+       STATS SECTION
+  ═══════════════════════════════════════════════════════════════ -->
+  <section class='stats'>
+    <div class='container'>
+      <div class='stats-grid'>
+        <div class='stat-item'>
+          <div class='stat-number'>193</div>
+          <div class='stat-label'>Evidence-Based Practices</div>
+        </div>
+        <div class='stat-item'>
+          <div class='stat-number'>1-5 min</div>
+          <div class='stat-label'>Per Practice</div>
+        </div>
+        <div class='stat-item'>
+          <div class='stat-number'>11</div>
+          <div class='stat-label'>Practice Categories</div>
+        </div>
+        <div class='stat-item'>
+          <div class='stat-number'>0</div>
+          <div class='stat-label'>Equipment Required</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════════
+       ABOUT SECTION
+  ═══════════════════════════════════════════════════════════════ -->
+  <section id='about' class='section about'>
+    <div class='container'>
+      <h2 class='section-title'>The Problem We Solve</h2>
+      <div class='about-content'>
+        <p>83% of workers suffer from work-related stress, costing US businesses $300 billion annually. Traditional wellness programs fail because they require too much time, special equipment, or ongoing commitment.</p>
+        <p><strong>Our solution:</strong> 193 quick, practical techniques your team can use the same day they learn them.</p>
+      </div>
+      
+      <div class='about-grid'>
+        <div class='about-card'>
+          <div class='about-icon'>⚡</div>
+          <h3>Time-Efficient</h3>
+          <p>Each practice takes 1-5 minutes. Fits perfectly into any schedule—no disruption to productivity.</p>
+        </div>
+        
+        <div class='about-card'>
+          <div class='about-icon'>🧠</div>
+          <h3>Evidence-Based</h3>
+          <p>Drawn from neuroscience, psychology, Traditional Chinese Medicine, and ancient wisdom traditions.</p>
+        </div>
+        
+        <div class='about-card'>
+          <div class='about-icon'>📊</div>
+          <h3>Immediate Impact</h3>
+          <p>Employees apply techniques the same day. No waiting for results—instant stress reduction and focus improvement.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════════
+       CATEGORIES SECTION
+  ═══════════════════════════════════════════════════════════════ -->
+  <section id='categories' class='section categories'>
+    <div class='container'>
+      <h2 class='section-title'>11 Evidence-Based Practice Categories</h2>
+      <p class='section-subtitle'>Comprehensive techniques addressing physical, mental, and emotional wellbeing</p>
+      
+      <div class='category-grid'>
+        <div class='category-card'>
+          <div class='category-header'>
+            <div class='category-icon'>🌿</div>
+            <div>
+              <h3>Body & Movement</h3>
+            </div>
+          </div>
+          <p class='category-description'>Physical techniques for stress release and energy. Includes somatic practices, power posing, and movement-based resets.</p>
+        </div>
+        
+        <div class='category-card'>
+          <div class='category-header'>
+            <div class='category-icon'>🍃</div>
+            <div>
+              <h3>Breathwork</h3>
+            </div>
+          </div>
+          <p class='category-description'>Proven breathing patterns for calm and focus. Navy SEAL techniques, neuroscience-backed methods, and traditional pranayama.</p>
+        </div>
+        
+        <div class='category-card'>
+          <div class='category-header'>
+            <div class='category-icon'>🌙</div>
+            <div>
+              <h3>Mind & Awareness</h3>
+            </div>
+          </div>
+          <p class='category-description'>Cognitive tools for clarity and resilience. Mindfulness practices, gratitude techniques, and mental reframing.</p>
+        </div>
+        
+        <div class='category-card'>
+          <div class='category-header'>
+            <div class='category-icon'>✨</div>
+            <div>
+              <h3>Mindset Reframing</h3>
+            </div>
+          </div>
+          <p class='category-description'>Perspective shifts from Stoic philosophy. Ancient wisdom for modern challenges and emotional regulation.</p>
+        </div>
+        
+        <div class='category-card'>
+          <div class='category-header'>
+            <div class='category-icon'>🌊</div>
+            <div>
+              <h3>Sensory Grounding</h3>
+            </div>
+          </div>
+          <p class='category-description'>Present-moment awareness techniques. Grounding exercises that pull you out of fight-or-flight response.</p>
+        </div>
+        
+        <div class='category-card'>
+          <div class='category-header'>
+            <div class='category-icon'>☯️</div>
+            <div>
+              <h3>TCM Acupressure</h3>
+            </div>
+          </div>
+          <p class='category-description'>Traditional pressure points for wellness. Proven acupressure techniques for stress, headaches, and energy.</p>
+        </div>
+        
+        <div class='category-card'>
+          <div class='category-header'>
+            <div class='category-icon'>🌾</div>
+            <div>
+              <h3>Qi Gong</h3>
+            </div>
+          </div>
+          <p class='category-description'>Ancient Chinese energy cultivation. Gentle movements and breathing for vitality and balance.</p>
+        </div>
+        
+        <div class='category-card'>
+          <div class='category-header'>
+            <div class='category-icon'>🏺</div>
+            <div>
+              <h3>Ancient Wisdom</h3>
+            </div>
+          </div>
+          <p class='category-description'>Time-tested practices from world traditions. Buddhist, Vedic, Indigenous, and Stoic techniques.</p>
+        </div>
+        
+        <div class='category-card'>
+          <div class='category-header'>
+            <div class='category-icon'>💫</div>
+            <div>
+              <h3>NLP Techniques</h3>
+            </div>
+          </div>
+          <p class='category-description'>Neurolinguistic tools for peak performance. Anchoring, reframing, and state management methods.</p>
+        </div>
+        
+        <div class='category-card'>
+          <div class='category-header'>
+            <div class='category-icon'>🌕</div>
+            <div>
+              <h3>Lunar & Elemental</h3>
+            </div>
+          </div>
+          <p class='category-description'>Natural rhythm alignment practices. Working with cycles and elemental awareness.</p>
+        </div>
+        
+        <div class='category-card'>
+          <div class='category-header'>
+            <div class='category-icon'>🔮</div>
+            <div>
+              <h3>Intention & Energy</h3>
+            </div>
+          </div>
+          <p class='category-description'>Goal-setting and mental clarity work. Visualization, intention-setting, and energy management.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════════
+       BENEFITS SECTION
+  ═══════════════════════════════════════════════════════════════ -->
+  <section id='benefits' class='section benefits'>
+    <div class='container'>
+      <h2 class='section-title'>Measurable Benefits for Your Organization</h2>
+      <p class='section-subtitle'>Real results that impact your bottom line</p>
+      
+      <div class='benefits-grid'>
+        <div class='benefit-card'>
+          <div class='benefit-icon'>📈</div>
+          <div class='benefit-content'>
+            <h3>Increased Productivity</h3>
+            <p>Reduced stress translates directly to better focus and output. Teams report noticeable improvements within weeks.</p>
+          </div>
+        </div>
+        
+        <div class='benefit-card'>
+          <div class='benefit-icon'>🧠</div>
+          <div class='benefit-content'>
+            <h3>Enhanced Decision-Making</h3>
+            <p>Clear-minded employees make better strategic choices. Stress clouds judgment—these practices clear the fog.</p>
+          </div>
+        </div>
+        
+        <div class='benefit-card'>
+          <div class='benefit-icon'>💼</div>
+          <div class='benefit-content'>
+            <h3>Lower Absenteeism</h3>
+            <p>Healthier, more resilient workforce means fewer sick days and better consistency.</p>
+          </div>
+        </div>
+        
+        <div class='benefit-card'>
+          <div class='benefit-icon'>🤝</div>
+          <div class='benefit-content'>
+            <h3>Improved Team Dynamics</h3>
+            <p>Emotional regulation leads to better collaboration. Teams that regulate stress work together more effectively.</p>
+          </div>
+        </div>
+        
+        <div class='benefit-card'>
+          <div class='benefit-icon'>🎯</div>
+          <div class='benefit-content'>
+            <h3>Higher Retention</h3>
+            <p>Employees value companies that invest in their wellbeing. Show your team you care about their health.</p>
+          </div>
+        </div>
+        
+        <div class='benefit-card'>
+          <div class='benefit-icon'>⚡</div>
+          <div class='benefit-content'>
+            <h3>Quick ROI</h3>
+            <p>Immediate application means immediate impact. No waiting months to see results from your wellness investment.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════════
+       FORMATS SECTION
+  ═══════════════════════════════════════════════════════════════ -->
+  <section id='formats' class='section formats'>
+    <div class='container'>
+      <h2 class='section-title'>Flexible Workshop Formats</h2>
+      <p class='section-subtitle'>Choose the format that fits your organization's needs and schedule</p>
+      
+      <div class='format-grid'>
+        <div class='format-card'>
+          <span class='format-duration'>4 Hours</span>
+          <h3>Half-Day Intensive</h3>
+          <p class='format-description'>Deep dive into 40-50 core practices across all categories. Hands-on practice sessions with expert guidance.</p>
+          <p class='format-ideal'><strong>Ideal for:</strong> Leadership teams, wellness champions, pilot programs</p>
+        </div>
+        
+        <div class='format-card'>
+          <span class='format-duration'>7 Hours</span>
+          <h3>Full-Day Immersion</h3>
+          <p class='format-description'>Comprehensive training covering 80+ practices with breakout groups and deep-dive sessions.</p>
+          <p class='format-ideal'><strong>Ideal for:</strong> Entire departments, company-wide rollouts, comprehensive training</p>
+        </div>
+        
+        <div class='format-card'>
+          <span class='format-duration'>6 × 1 Hour</span>
+          <h3>Lunch & Learn Series</h3>
+          <p class='format-description'>Weekly sessions focusing on one category at a time over 6 weeks. Gradual adoption with ongoing reinforcement.</p>
+          <p class='format-ideal'><strong>Ideal for:</strong> Ongoing wellness initiatives, culture building, minimal disruption</p>
+        </div>
+        
+        <div class='format-card'>
+          <span class='format-duration'>Tailored</span>
+          <h3>Custom Program</h3>
+          <p class='format-description'>We design a program specific to your organization's unique needs and challenges.</p>
+          <p class='format-ideal'><strong>Ideal for:</strong> Specific outcomes, unique workplace challenges, multi-location teams</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════════
+       TESTIMONIALS SECTION
+  ═══════════════════════════════════════════════════════════════ -->
+  <section class='section testimonials'>
+    <div class='container'>
+      <h2 class='section-title'>What Organizations Are Saying</h2>
+      
+      <div class='testimonial-grid'>
+        <div class='testimonial-card'>
+          <div class='quote-mark'>&ldquo;</div>
+          <p class='testimonial-text'>Our team's stress levels dropped measurably after implementing just 5 of these practices into our daily routine. The breathing techniques alone have been game-changing.</p>
+          <p class='testimonial-author'>Sarah Chen</p>
+          <p class='testimonial-company'>HR Director, Tech Startup (150 employees)</p>
+        </div>
+        
+        <div class='testimonial-card'>
+          <div class='quote-mark'>&ldquo;</div>
+          <p class='testimonial-text'>The techniques transformed how we handle high-pressure client meetings. Simple but incredibly effective—our team actually uses these daily.</p>
+          <p class='testimonial-author'>Michael Rodriguez</p>
+          <p class='testimonial-company'>Operations Manager, Financial Services</p>
+        </div>
+        
+        <div class='testimonial-card'>
+          <div class='quote-mark'>&ldquo;</div>
+          <p class='testimonial-text'>Finally, a wellness program that doesn't require expensive equipment or major time commitment. Our employees actually adopted these practices—that's the real measure of success.</p>
+          <p class='testimonial-author'>Jennifer Park</p>
+          <p class='testimonial-company'>Wellness Coordinator, Healthcare Organization</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════════
+       CONTACT SECTION
+  ═══════════════════════════════════════════════════════════════ -->
+  <section id='contact' class='section contact'>
+    <div class='container'>
+      <h2>Ready to Transform Your Workplace?</h2>
+      <div class='contact-content'>
+        <p>Schedule a free 15-minute consultation to explore how the Micro-Practice Method can support your team's wellbeing and performance.</p>
+        
+        <div class='contact-methods'>
+          <div class='contact-method'>
+            <div class='contact-method-icon'>📱</div>
+            <h3>WhatsApp</h3>
+            <a href='https://wa.me/27823388267' target='_blank'>+27 82 338 8267</a>
+          </div>
+          
+          <div class='contact-method'>
+            <div class='contact-method-icon'>📧</div>
+            <h3>Email</h3>
+            <a href='mailto:lafem01@icloud.com'>lafem01@icloud.com</a>
+          </div>
+        </div>
+        
+        <div style='margin-top: 3rem;'>
+          <a href='https://wa.me/27823388267?text=Hi%2C%20I%27m%20interested%20in%20learning%20more%20about%20the%20Workplace%20Wellness%20Workshop' class='btn btn-primary' target='_blank'>Start WhatsApp Conversation</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════════════════════════════ -->
+  <footer class='footer'>
+    <div class='container'>
+      <p>&copy; 2024 Micro-Practice Method. Transform workplace stress into peak performance.</p>
+      <p style='margin-top: 0.5rem; font-size: 0.9rem;'>193 Evidence-Based Micro-Practices for Corporate Wellness</p>
+    </div>
+  </footer>
+
+</body>
+</html>
